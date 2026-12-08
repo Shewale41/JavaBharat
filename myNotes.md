@@ -13,4 +13,9 @@
     
 4. Error and exception are both comes under the Throwable class
    
-5. 
+5. Custom Exceptions
+  - for custom exceptions we have to extend the RuntimeException class and call the construtor to send the message 
+    
+6. Rest APi call path 
+   Client -> Http Request -> Controller -> 
+   Service -> Repository -> Database 
