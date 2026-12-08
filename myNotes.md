@@ -19,3 +19,7 @@
 6. Rest APi call path 
    Client -> Http Request -> Controller -> 
    Service -> Repository -> Database 
+
+7. Spring and Springboot 
+   - spring is an java framework provides security , web infrastructure , data access
+   - Springboot built on springboot to provide auto configuration and reduces many manual tasks 
