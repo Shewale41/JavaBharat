@@ -23,3 +23,8 @@
 7. Spring and Springboot 
    - spring is an java framework provides security , web infrastructure , data access
    - Springboot built on springboot to provide auto configuration and reduces many manual tasks 
+
+8. Java Generic
+  - Java genric classes That accepts generic object type <T> A class with this Type can take any type of Object at the time of declaration 
+  - Note it can only take objects and primitive types like int , char okay can take Integer , Character 
+
